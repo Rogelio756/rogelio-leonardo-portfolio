@@ -39,11 +39,11 @@
     sec_skills_title: "Technical Skills",
     sec_projects_label: "APPLIED RESEARCH & EMBEDDED DEPLOYMENTS",
     sec_projects_title: "Featured Projects",
-    sec_publications_label: "PEER-REVIEWED SCIENTIFIC RESEARCH",
+    sec_publications_label: "PEER-REVIEWED RESEARCH // OUTREACH // CONFERENCES",
     sec_publications_title: "Publications",
     sec_awards_label: "HONORS // HACKATHONS // CONGRESSES",
     sec_awards_title: "Awards & Recognition",
-    sec_experience_label: "INDUSTRY // TRACK RECORD",
+    sec_experience_label: "INDUSTRY // TEACHING",
     sec_experience_title: "Professional Experience",
     sec_education_label: "ACADEMIC BACKGROUND // PROGRAMS",
     sec_education_title: "Education",
@@ -114,7 +114,7 @@
     pub_note: "Presented at MCPR 2026 (18th Mexican Conference on Pattern Recognition, organized by INAOE), Ciudad Juárez, Chihuahua, June 2026.",
     pub_copy_btn: "Copy Citation",
     pub_springer_btn: "Read on Springer",
-    pub_talk_btn: "MUTVI 2026 Talk",
+    pub_talk_btn: "MUTVI 2026 Video",
     pub_copied_btn: "Copied!",
 
     // Awards Items
@@ -156,15 +156,15 @@
     award_fwl_type: "Finalist",
     award_fwl_title: "Falling Walls Lab Mexico",
     award_fwl_org: "Mexico City · National final · Sep 2026",
-    award_fwl_desc: "Pitching the edge-AI ADAS research behind my Springer LNCS paper.",
-    award_mutvi_type: "Oral Presentation",
-    award_mutvi_title: "MUTVI Recognition",
-    award_mutvi_org: "UAM International Multidisciplinary Colloquium on Information Visualization",
-    award_mutvi_desc: "“El copiloto que nunca duerme” (The co-pilot that never sleeps).",
+    award_fwl_desc: "Pitch “Breaking the wall of human error on the road”, built on the edge-AI ADAS research behind my Springer LNCS paper. One of 15 finalists selected from 50 applications.",
+    award_mutvi_type: "Infographic Exhibition",
+    award_mutvi_title: "MUTVI 2026",
+    award_mutvi_org: "4th International Multidisciplinary and Transdisciplinary Colloquium on Information Visualization · UAM Azcapotzalco",
+    award_mutvi_desc: "Two infographics: an embedded architecture for real-time vehicle perception and LPR, and “El copiloto que nunca duerme” (The co-pilot that never sleeps).",
     award_neo_type: "Speaker",
     award_neo_title: "NEO 2025",
-    award_neo_org: "International Workshop on Numerical and Evolutionary Optimization · Tijuana",
-    award_neo_desc: "Distributed AI architecture and real-time perception pipelines.",
+    award_neo_org: "12th International Workshop on Numerical and Evolutionary Optimization · TecNM Tijuana, CINVESTAV, IPN",
+    award_neo_desc: "Oral session: the embedded vehicle-perception and LPR system later published in Springer LNCS.",
     award_santander_type: "Executive Pitch",
     award_santander_title: "Santander Reto Universitario",
     award_santander_org: "Presented to Samsung senior executive leadership",
@@ -193,7 +193,7 @@
     // Publications: venues timeline
     venue_label: "Presented at",
     venue_neo_meta: "Tijuana · Sep 2025 · Abstract ↗",
-    venue_mutvi_meta: "UAM · May 2026 · Talk ↗",
+    venue_mutvi_meta: "UAM · May 2026 · Video ↗",
     venue_mcpr_meta: "Ciudad Juárez · Jun 2026 · Paper ↗",
     venue_fwl_meta: "Mexico City · Sep 2026 · UAM news ↗",
 
@@ -295,7 +295,33 @@
     aria_play_p1: "Play CAMAXTLI Live Demo Video",
     aria_play_p3: "Play the road risk system demo: object detection and semantic segmentation",
     aria_play_p4: "Play IoT Plant-Care Video",
-    aria_close_modal: "Close modal"
+    aria_close_modal: "Close modal",
+    ql_scopus: "Scopus",
+    ql_dblp: "DBLP",
+    contact_lbl_scopus: "Scopus Author ID",
+    contact_lbl_dblp: "DBLP Profile",
+    pub_ids_label: "Author profiles",
+    pub_group_peer: "Peer-reviewed · Conference proceedings",
+    pub_group_outreach: "Science communication · Accepted",
+    pub_group_talks: "Conference participation",
+    pub_azcatl_badge: "AZCATL · ACCEPTED, IN PRESS",
+    pub_azcatl_note: "Accepted November 4, 2026 · to be published. Open-access, semiannual journal edited by UAM Azcapotzalco.",
+    research_label: "Research interests",
+    research_1: "Embedded perception for autonomous systems",
+    research_2: "Edge AI: on-device inference on NPUs",
+    research_3: "Robotics & control",
+    research_4: "Formal modeling of real-time systems (queueing theory)",
+    edu_1_thesis_label: "Capstone project / Thesis",
+    edu_1_thesis: "Cognitive ADAS with Edge AI for vehicle perception and license plate recognition",
+    edu_1_advisors_label: "Advisors (UAM Azcapotzalco)",
+    exp_teach_company: "UAM Azcapotzalco · Basic Sciences and Engineering Division (CBI)",
+    exp_teach_role: "Mathematics Tutor (Teaching Experience)",
+    exp_teach_date: "Apr 27 – Jun 27, 2019",
+    exp_teach_desc: "Tutor for the Mathematics course in the university's free preparation program for the UAM admission exam. Certificate issued by the Rectorate of the Azcapotzalco unit.",
+    award_link_cronica: "La Crónica ↗",
+    press_title: "In the press",
+    press_meta: "Sep 22, 2026 · Named among the 15 finalists selected from 50 applications ↗",
+    press_uam_outlet: "UAM Bulletin · No. 738"
   },
 
   es: {
@@ -331,11 +357,11 @@
     sec_skills_title: "Habilidades Técnicas",
     sec_projects_label: "INVESTIGACIÓN APLICADA Y DESPLIEGUE EMBEBIDO",
     sec_projects_title: "Proyectos Destacados",
-    sec_publications_label: "INVESTIGACIÓN CIENTÍFICA ARBITRADA",
+    sec_publications_label: "INVESTIGACIÓN ARBITRADA // DIVULGACIÓN // CONGRESOS",
     sec_publications_title: "Publicaciones",
     sec_awards_label: "DISTINCIONES // HACKATHONS // CONGRESOS",
     sec_awards_title: "Premios y Reconocimientos",
-    sec_experience_label: "INDUSTRIA // EXPERIENCIA",
+    sec_experience_label: "INDUSTRIA // DOCENCIA",
     sec_experience_title: "Experiencia Profesional",
     sec_education_label: "FORMACIÓN ACADÉMICA // PROGRAMAS",
     sec_education_title: "Educación",
@@ -406,7 +432,7 @@
     pub_note: "Presentado en MCPR 2026 (18.ª Conferencia Mexicana sobre Reconocimiento de Patrones, organizada por el INAOE), Ciudad Juárez, Chihuahua, junio 2026.",
     pub_copy_btn: "Copiar Cita",
     pub_springer_btn: "Leer en Springer",
-    pub_talk_btn: "Ponencia MUTVI 2026",
+    pub_talk_btn: "Video MUTVI 2026",
     pub_copied_btn: "¡Copiado!",
 
     // Awards Items
@@ -448,15 +474,15 @@
     award_fwl_type: "Finalista",
     award_fwl_title: "Falling Walls Lab México",
     award_fwl_org: "Ciudad de México · Final nacional · sep 2026",
-    award_fwl_desc: "Presentando la investigación de ADAS con edge AI detrás de mi artículo en Springer LNCS.",
-    award_mutvi_type: "Ponencia Oral",
-    award_mutvi_title: "Reconocimiento MUTVI",
-    award_mutvi_org: "Coloquio Internacional Multidisciplinario de Visualización de Información, UAM",
-    award_mutvi_desc: "“El copiloto que nunca duerme”.",
+    award_fwl_desc: "Pitch “Breaking the wall of human error on the road”, basado en la investigación de ADAS con edge AI detrás de mi artículo en Springer LNCS. Uno de 15 finalistas seleccionados entre 50 postulaciones.",
+    award_mutvi_type: "Exposición de infografías",
+    award_mutvi_title: "MUTVI 2026",
+    award_mutvi_org: "Cuarto Coloquio Internacional Multidisciplinario y Transdisciplinario de Visualización de la Información · UAM Azcapotzalco",
+    award_mutvi_desc: "Dos infografías: arquitectura embebida para percepción vehicular y LPR en tiempo real, y “El copiloto que nunca duerme: IA para que el auto piense por ti”.",
     award_neo_type: "Ponente",
     award_neo_title: "NEO 2025",
-    award_neo_org: "Taller Internacional de Optimización Numérica y Evolutiva · Tijuana",
-    award_neo_desc: "Arquitectura de IA distribuida y pipelines de percepción en tiempo real.",
+    award_neo_org: "12th International Workshop on Numerical and Evolutionary Optimization · TecNM Tijuana, CINVESTAV, IPN",
+    award_neo_desc: "Sesión oral: el sistema embebido de percepción vehicular y LPR publicado después en Springer LNCS.",
     award_santander_type: "Pitch Ejecutivo",
     award_santander_title: "Santander Reto Universitario",
     award_santander_org: "Presentado ante la alta dirección ejecutiva de Samsung",
@@ -485,7 +511,7 @@
     // Publications: venues timeline
     venue_label: "Presentado en",
     venue_neo_meta: "Tijuana · sep 2025 · Resumen ↗",
-    venue_mutvi_meta: "UAM · may 2026 · Ponencia ↗",
+    venue_mutvi_meta: "UAM · may 2026 · Video ↗",
     venue_mcpr_meta: "Ciudad Juárez · jun 2026 · Artículo ↗",
     venue_fwl_meta: "CDMX · sep 2026 · Nota UAM ↗",
 
@@ -587,23 +613,63 @@
     aria_play_p1: "Reproducir demo en vivo de CAMAXTLI",
     aria_play_p3: "Reproducir demo del sistema de riesgo vial: detección de objetos y segmentación semántica",
     aria_play_p4: "Reproducir video del sistema IoT de cuidado de plantas",
-    aria_close_modal: "Cerrar ventana"
+    aria_close_modal: "Cerrar ventana",
+    ql_scopus: "Scopus",
+    ql_dblp: "DBLP",
+    contact_lbl_scopus: "ID de autor Scopus",
+    contact_lbl_dblp: "Perfil DBLP",
+    pub_ids_label: "Perfiles de autor",
+    pub_group_peer: "Arbitrado · Memorias de congreso",
+    pub_group_outreach: "Divulgación · Aceptado",
+    pub_group_talks: "Participación en congresos",
+    pub_azcatl_badge: "AZCATL · ACEPTADO, POR PUBLICARSE",
+    pub_azcatl_note: "Aceptado el 4 de noviembre de 2026 · por publicarse. Revista semestral de acceso abierto editada por la UAM Azcapotzalco.",
+    research_label: "Líneas de investigación",
+    research_1: "Percepción embebida para sistemas autónomos",
+    research_2: "Edge AI: inferencia en el dispositivo con NPU",
+    research_3: "Robótica y control",
+    research_4: "Modelado formal de sistemas en tiempo real (teoría de colas)",
+    edu_1_thesis_label: "Proyecto terminal / Tesis",
+    edu_1_thesis: "Sistema ADAS cognitivo con Edge AI para percepción vehicular y reconocimiento de placas",
+    edu_1_advisors_label: "Asesores (UAM Azcapotzalco)",
+    exp_teach_company: "UAM Azcapotzalco · División de Ciencias Básicas e Ingeniería",
+    exp_teach_role: "Asesor en la UEA Matemáticas (Experiencia docente)",
+    exp_teach_date: "27 abr – 27 jun 2019",
+    exp_teach_desc: "Cursos Gratuitos de Preparación para el Examen de Admisión, Universidad Autónoma Metropolitana, Unidad Azcapotzalco. Constancia otorgada por la Rectoría de la Unidad.",
+    award_link_cronica: "La Crónica ↗",
+    press_title: "En los medios",
+    press_meta: "22 sep 2026 · Mencionado entre los 15 finalistas seleccionados de 50 postulaciones ↗",
+    press_uam_outlet: "Boletín UAM · Núm. 738"
   }
 };
 
-const BIBTEX_CITATION = `@inproceedings{mendez2026embedded,
-  author    = {M{\\'e}ndez-Mac{\\'\\i}as, Rogelio Leonardo and Villegas-Cortez, Juan and Ferreyra Ram{\\'\\i}rez, Axel and Z{\\'u}{\\~n}iga-L{\\'o}pez, Arturo and Cordero-S{\\'a}nchez, Salvador},
-  title     = {Embedded System for Vehicle Environment Perception and License Plate Recognition (LPR) Using Computer Vision and Deep Learning},
-  booktitle = {Pattern Recognition. MCPR 2026},
+const BIBTEX_CITATION = `@inproceedings{MendezMacias2026embedded,
+  author    = {Rogelio Leonardo Mendez{-}Macias and
+               Juan Villegas{-}Cortez and
+               Andr{\\'{e}}s Ferreyra{-}Ram{\\'{\\i}}rez and
+               Arturo Z{\\'{u}}{\\~{n}}iga{-}L{\\'{o}}pez and
+               Salom{\\'{o}}n Cordero{-}S{\\'{a}}nchez},
+  editor    = {Vianey Guadalupe Cruz{-}S{\\'{a}}nchez and
+               Osslan Osiris Vergara{-}Villegas and
+               Juan Humberto Sossa Azuela and
+               Jes{\\'{u}}s Ariel Carrasco{-}Ochoa and
+               Jos{\\'{e}} Francisco Mart{\\'{\\i}}nez Trinidad and
+               Jos{\\'{e}} Arturo Olvera{-}L{\\'{o}}pez},
+  title     = {Embedded System for Vehicle Environment Perception and License Plate
+               Recognition {(LPR)} Using Computer Vision and Deep Learning},
+  booktitle = {Pattern Recognition - 18th Mexican Conference, {MCPR} 2026, Ciudad
+               Ju{\\'{a}}rez, Mexico, June 24-27, 2026, Proceedings},
   series    = {Lecture Notes in Computer Science},
   volume    = {16623},
   pages     = {247--258},
-  publisher = {Springer, Cham},
+  publisher = {Springer},
+  address   = {Cham},
   year      = {2026},
-  doi       = {10.1007/978-3-032-28393-1_22}
+  isbn      = {978-3-032-28392-4},
+  doi       = {10.1007/978-3-032-28393-1\\_22}
 }`;
 
-const PLAIN_CITATION = `Méndez-Macías, R.L., Villegas-Cortez, J., Ferreyra Ramírez, A., Zúñiga-López, A., Cordero-Sánchez, S. "Embedded System for Vehicle Environment Perception and License Plate Recognition (LPR) Using Computer Vision and Deep Learning." In: Pattern Recognition. MCPR 2026, Lecture Notes in Computer Science, vol. 16623. Springer, Cham (2026), pp. 247–258. DOI: https://doi.org/10.1007/978-3-032-28393-1_22`;
+const PLAIN_CITATION = `R. L. Mendez-Macias, J. Villegas-Cortez, A. Ferreyra-Ramírez, A. Zúñiga-López, and S. Cordero-Sánchez, "Embedded System for Vehicle Environment Perception and License Plate Recognition (LPR) Using Computer Vision and Deep Learning," in Pattern Recognition (MCPR 2026), V. G. Cruz-Sánchez, O. O. Vergara-Villegas, J. H. Sossa-Azuela, J. A. Carrasco-Ochoa, J. F. Martínez-Trinidad, and J. A. Olvera-López, Eds., Lecture Notes in Computer Science, vol. 16623. Cham: Springer Nature Switzerland, 2026, pp. 247–258. DOI: 10.1007/978-3-032-28393-1_22`;
 
 // Attach to window for global browser access
   window.I18N_DATA = I18N_DATA;

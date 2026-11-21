@@ -1407,6 +1407,137 @@ img {
   gap: 10px;
 }
 
+/* Typed publication groups (peer-reviewed / outreach / conferences) */
+.pub-group-title {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 36px 0 14px;
+}
+
+.pub-ids + .pub-group-title {
+  margin-top: 0;
+}
+
+.pub-ids {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.pub-ids-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-right: 4px;
+}
+
+.pub-id {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-1);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.pub-id:hover {
+  background: var(--bg-surface-3);
+}
+
+.pub-id-orcid { color: #A6CE39; }
+.pub-id-scopus { color: #F28C38; }
+.pub-id-dblp { color: #7BA7D9; }
+.pub-id-orcid:hover { border-color: #A6CE39; }
+.pub-id-scopus:hover { border-color: #F28C38; }
+.pub-id-dblp:hover { border-color: #7BA7D9; }
+
+.citation-coauthor {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(148, 163, 184, 0.35);
+  text-underline-offset: 3px;
+}
+
+.citation-coauthor:hover {
+  color: var(--accent-cyan);
+  text-decoration-color: currentColor;
+}
+
+.citation-card-compact {
+  padding: 24px 28px;
+}
+
+.citation-badge-pending {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.4);
+  color: var(--accent-cyan);
+}
+
+/* Press coverage strip (inside Awards) */
+.press-block {
+  margin-top: 40px;
+}
+
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+}
+
+.press-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px 24px;
+  border-radius: var(--radius-card);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.press-card:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-2px);
+}
+
+.press-outlet {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.press-headline {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  line-height: 1.45;
+}
+
+.press-meta {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.award-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: auto;
+}
+
 /* ==========================================================================
    AWARDS & RECOGNITION SECTION (Featured pair + compact row)
    ========================================================================== */
@@ -1752,6 +1883,16 @@ img {
 .contact-icon-orcid {
   color: #A6CE39;
   background: rgba(166, 206, 57, 0.1);
+}
+
+.contact-icon-scopus {
+  color: #F28C38;
+  background: rgba(242, 140, 56, 0.1);
+}
+
+.contact-icon-dblp {
+  color: #7BA7D9;
+  background: rgba(123, 167, 217, 0.1);
 }
 
 .contact-link-card:hover .contact-icon {
@@ -2435,7 +2576,7 @@ html {
 
 .ql-socials {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   margin-top: 14px;
 }
@@ -2465,6 +2606,8 @@ html {
 .ql-github svg { color: #FFFFFF; }
 .ql-email svg { color: var(--accent-cyan); }
 .ql-orcid svg { color: #A6CE39; }
+.ql-scopus svg { color: #F28C38; }
+.ql-dblp svg { color: #7BA7D9; }
 
 /* Headline metrics kept as a compact proof strip */
 .ql-proof {
@@ -2849,4 +2992,59 @@ a.venue-inner .venue-meta {
   .contact-card {
     padding: 24px 18px;
   }
+}
+
+/* ==========================================================================
+   ACADEMIC ADDITIONS (Nov 2026): research lines, thesis/advisors, teaching
+   ========================================================================== */
+.exp-card + .exp-card {
+  margin-top: 20px;
+}
+
+.research-lines {
+  margin-top: 24px;
+}
+
+.research-lines-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.research-lines-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.edu-thesis {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.edu-sub-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.edu-thesis a {
+  color: var(--accent-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(56, 189, 248, 0.4);
 }
