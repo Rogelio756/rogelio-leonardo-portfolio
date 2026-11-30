@@ -3048,3 +3048,16 @@ a.venue-inner .venue-meta {
   text-underline-offset: 3px;
   text-decoration-color: rgba(56, 189, 248, 0.4);
 }
+
+/* Lists inside project detail blocks */
+.project-block-text .project-list {
+  margin: 10px 0 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.project-block-text .project-list li::marker {
+  color: var(--accent-cyan);
+}
