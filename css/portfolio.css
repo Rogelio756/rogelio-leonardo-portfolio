@@ -1460,6 +1460,8 @@ img {
 .pub-id-orcid:hover { border-color: #A6CE39; }
 .pub-id-scopus:hover { border-color: #F28C38; }
 .pub-id-dblp:hover { border-color: #7BA7D9; }
+.pub-id-scholar { color: #4285F4; }
+.pub-id-scholar:hover { border-color: #4285F4; }
 
 .citation-coauthor {
   color: inherit;
@@ -1893,6 +1895,16 @@ img {
 .contact-icon-dblp {
   color: #7BA7D9;
   background: rgba(123, 167, 217, 0.1);
+}
+
+.contact-icon-scholar {
+  color: #4285F4;
+  background: rgba(66, 133, 244, 0.1);
+}
+
+/* Odd card count: last profile card spans the full row */
+.contact-grid > .contact-link-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
 }
 
 .contact-link-card:hover .contact-icon {
@@ -2576,7 +2588,7 @@ html {
 
 .ql-socials {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 8px;
   margin-top: 14px;
 }
@@ -2608,6 +2620,7 @@ html {
 .ql-orcid svg { color: #A6CE39; }
 .ql-scopus svg { color: #F28C38; }
 .ql-dblp svg { color: #7BA7D9; }
+.ql-scholar svg { color: #4285F4; }
 
 /* Headline metrics kept as a compact proof strip */
 .ql-proof {
