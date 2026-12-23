@@ -156,6 +156,25 @@ function setupCitationCopy() {
       });
     });
   }
+
+  // AZCATL outreach article
+  const azcatlCopyBtn = document.getElementById('btn-copy-citation-azcatl');
+  if (azcatlCopyBtn) {
+    azcatlCopyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(window.AZCATL_CITATION || '').then(() => {
+        showToast(I18N_DATA[currentLang].toast_copied || "Citation copied!");
+      });
+    });
+  }
+
+  const azcatlBibtexBtn = document.getElementById('btn-copy-bibtex-azcatl');
+  if (azcatlBibtexBtn) {
+    azcatlBibtexBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(window.AZCATL_BIBTEX || '').then(() => {
+        showToast("BibTeX copied to clipboard!");
+      });
+    });
+  }
 }
 
 // CV Modal Handlers

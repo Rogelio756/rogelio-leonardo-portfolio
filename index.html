@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Main Stylesheet (bump ?v= here and on the scripts below whenever css/js change, so cached copies refresh) -->
-  <link rel="stylesheet" href="css/portfolio.css?v=20261222a">
+  <link rel="stylesheet" href="css/portfolio.css?v=20261222b">
 </head>
 <body data-page="home">
 
@@ -832,23 +832,56 @@
         </div>
 
         <h3 class="pub-group-title" data-i18n="pub_group_outreach">Science communication · Published</h3>
-        <div class="citation-card citation-card-compact" id="citation-card-azcatl">
+        <div class="citation-card" id="citation-card-azcatl">
           <div class="citation-header">
             <div class="citation-badge">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
               <span data-i18n="pub_azcatl_badge">AZCATL 2026 · SCIENCE OUTREACH ARTICLE · PUBLISHED</span>
             </div>
+
+            <div class="citation-actions">
+              <button class="btn-project-link" id="btn-copy-citation-azcatl">
+                <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                <span data-i18n="pub_copy_btn">Copy Citation</span>
+              </button>
+              <button class="btn-project-link" id="btn-copy-bibtex-azcatl">
+                <span>BibTeX</span>
+              </button>
+              <a href="https://azcatl.azc.uam.mx/index.php/azcatl/article/view/143" target="_blank" rel="noopener noreferrer" class="btn-project-link primary-action" id="pub-azcatl-link">
+                <span data-i18n="pub_azcatl_btn">Read on AZCATL</span>
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+              <a href="https://azcatl.azc.uam.mx/index.php/azcatl/article/download/143/169" target="_blank" rel="noopener noreferrer" class="btn-project-link" id="pub-azcatl-pdf">
+                <span>PDF</span>
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
+            </div>
           </div>
-          <div class="citation-content">
-            Villegas Cortez, J., <span class="citation-author-highlight">Méndez Macías, R. L.</span>, Ferreyra Ramírez, A., &amp; Zúñiga López, A. (2026).
-            <span class="citation-title-highlight" lang="es">"El copiloto que nunca duerme: inteligencia artificial para que tu auto piense por ti."</span>
-            <em lang="es">AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación</em>, 4(9), 25–30.
-          </div>
-          <div class="citation-meta">
-            <a href="https://doi.org/10.24275/AZC2026C004" target="_blank" rel="noopener noreferrer" class="citation-doi" id="doi-link-azcatl">
-              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
-              <span>DOI: https://doi.org/10.24275/AZC2026C004</span>
+
+          <div class="citation-layout">
+            <a href="https://azcatl.azc.uam.mx/index.php/azcatl/article/view/143" target="_blank" rel="noopener noreferrer" class="pub-cover" id="pub-cover-azcatl">
+              <img src="assets/images/azcatl-2026-cover.jpg" alt="Cover of AZCATL, year 4, issue 9 (August–December 2026), Universidad Autónoma Metropolitana" data-i18n-alt="pub_azcatl_cover_alt" width="422" height="546" loading="lazy">
+              <span class="pub-cover-caption">AZCATL · 4(9)</span>
             </a>
-            <div class="citation-presentation" data-i18n="pub_azcatl_note">Outreach article explaining how AI-based driver assistance systems perceive the road, written for a general audience.</div>
+
+            <div class="citation-body">
+            <div class="citation-content">
+              Villegas Cortez, J., <span class="citation-author-highlight">Méndez Macías, R. L.</span>, Ferreyra Ramírez, A., &amp; Zúñiga López, A. (2026).
+              <span class="citation-title-highlight" lang="es">"El copiloto que nunca duerme: inteligencia artificial para que tu auto piense por ti."</span>
+              <em lang="es">AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación</em>, 4(9), 25–30.
+            </div>
+
+            <p class="citation-summary" data-i18n="pub_azcatl_summary" data-i18n-html="true"><strong>In short:</strong> outreach article explaining how AI-based driver assistance systems perceive the road, written for a general audience.</p>
+
+            <div class="citation-meta">
+              <a href="https://doi.org/10.24275/AZC2026C004" target="_blank" rel="noopener noreferrer" class="citation-doi" id="doi-link-azcatl">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                <span>DOI: https://doi.org/10.24275/AZC2026C004</span>
+              </a>
+
+              <div class="citation-presentation" data-i18n="pub_azcatl_note">Universidad Autónoma Metropolitana, Azcapotzalco · Year 4, issue 9, August–December 2026.</div>
+            </div>
+            </div>
           </div>
         </div>
 
@@ -1288,7 +1321,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/content.js?v=20261222a"></script>
-  <script src="js/portfolio.js?v=20261222a"></script>
+  <script src="js/content.js?v=20261222b"></script>
+  <script src="js/portfolio.js?v=20261222b"></script>
 </body>
 </html>

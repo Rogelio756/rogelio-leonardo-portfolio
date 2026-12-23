@@ -310,7 +310,10 @@
     pub_group_abstracts: "Conference abstract",
     pub_group_talks: "Conference participation",
     pub_azcatl_badge: "AZCATL 2026 · SCIENCE OUTREACH ARTICLE · PUBLISHED",
-    pub_azcatl_note: "Outreach article explaining how AI-based driver assistance systems perceive the road, written for a general audience.",
+    pub_azcatl_summary: "<strong>In short:</strong> outreach article explaining how AI-based driver assistance systems perceive the road, written for a general audience.",
+    pub_azcatl_note: "Universidad Autónoma Metropolitana, Azcapotzalco · Year 4, issue 9, August–December 2026.",
+    pub_azcatl_btn: "Read on AZCATL",
+    pub_azcatl_cover_alt: "Cover of AZCATL, year 4, issue 9 (August–December 2026), Universidad Autónoma Metropolitana",
     pub_neo_badge: "NEO 2025 · CONFERENCE ABSTRACT",
     pub_neo_btn: "Book of Abstracts (PDF)",
     pub_neo_note: "Early version of the work later published as a full paper at MCPR 2026.",
@@ -650,7 +653,10 @@
     pub_group_abstracts: "Resumen en congreso",
     pub_group_talks: "Participación en congresos",
     pub_azcatl_badge: "AZCATL 2026 · ARTÍCULO DE DIVULGACIÓN · PUBLICADO",
-    pub_azcatl_note: "Artículo de divulgación que explica cómo perciben el camino los sistemas de asistencia al conductor basados en IA, escrito para público general.",
+    pub_azcatl_summary: "<strong>En pocas palabras:</strong> artículo de divulgación que explica cómo perciben el camino los sistemas de asistencia al conductor basados en IA, escrito para público general.",
+    pub_azcatl_note: "Universidad Autónoma Metropolitana, Azcapotzalco · Año 4, número 9, agosto–diciembre de 2026.",
+    pub_azcatl_btn: "Leer en AZCATL",
+    pub_azcatl_cover_alt: "Portada de AZCATL, año 4, número 9 (agosto–diciembre de 2026), Universidad Autónoma Metropolitana",
     pub_neo_badge: "NEO 2025 · RESUMEN EN CONGRESO",
     pub_neo_btn: "Libro de resúmenes (PDF)",
     pub_neo_note: "Versión preliminar del trabajo publicado después como artículo completo en MCPR 2026.",
@@ -715,8 +721,28 @@ const BIBTEX_CITATION = `@inproceedings{MendezMacias2026embedded,
 
 const PLAIN_CITATION = `R. L. Mendez-Macias, J. Villegas-Cortez, A. Ferreyra-Ramírez, A. Zúñiga-López, and S. Cordero-Sánchez, "Embedded System for Vehicle Environment Perception and License Plate Recognition (LPR) Using Computer Vision and Deep Learning," in Pattern Recognition (MCPR 2026), V. G. Cruz-Sánchez, O. O. Vergara-Villegas, J. H. Sossa-Azuela, J. A. Carrasco-Ochoa, J. F. Martínez-Trinidad, and J. A. Olvera-López, Eds., Lecture Notes in Computer Science, vol. 16623. Cham: Springer Nature Switzerland, 2026, pp. 247–258. DOI: 10.1007/978-3-032-28393-1_22`;
 
+const AZCATL_BIBTEX = `@article{VillegasCortez2026copiloto,
+  author    = {Villegas Cortez, Juan and
+               M{\\'{e}}ndez Mac{\\'{\\i}}as, Rogelio Leonardo and
+               Ferreyra Ram{\\'{\\i}}rez, Andr{\\'{e}}s and
+               Z{\\'{u}}{\\~{n}}iga L{\\'{o}}pez, Arturo},
+  title     = {El copiloto que nunca duerme: inteligencia artificial para que tu
+               auto piense por ti},
+  journal   = {AZCATL Revista de Divulgaci{\\'{o}}n en Ciencias, Ingenier{\\'{\\i}}a
+               e Innovaci{\\'{o}}n},
+  volume    = {4},
+  number    = {9},
+  pages     = {25--30},
+  year      = {2026},
+  doi       = {10.24275/AZC2026C004}
+}`;
+
+const AZCATL_CITATION = `Villegas Cortez, J., Méndez Macías, R. L., Ferreyra Ramírez, A., & Zúñiga López, A. (2026). El copiloto que nunca duerme: inteligencia artificial para que tu auto piense por ti. AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación, 4(9), 25–30. https://doi.org/10.24275/AZC2026C004`;
+
 // Attach to window for global browser access
   window.I18N_DATA = I18N_DATA;
+  window.AZCATL_BIBTEX = AZCATL_BIBTEX;
+  window.AZCATL_CITATION = AZCATL_CITATION;
   window.BIBTEX_CITATION = BIBTEX_CITATION;
   window.PLAIN_CITATION = PLAIN_CITATION;
 })();
