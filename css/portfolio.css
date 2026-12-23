@@ -2868,10 +2868,20 @@ a.venue-inner .venue-meta {
   color: var(--accent-emerald);
 }
 
+/* Honeycomb layout: 3 + 3, second row offset by half a card */
 .cred-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 16px;
+}
+
+.cred-grid > .cred-card {
+  grid-column: span 2;
+}
+
+.cred-grid > .cred-card:nth-child(4) {
+  grid-column: 2 / span 2;
 }
 
 .cred-card {
@@ -2888,12 +2898,39 @@ a.venue-inner .venue-meta {
   transition: transform 0.4s var(--ease-out), border-color 0.25s ease, box-shadow 0.4s var(--ease-out);
 }
 
+/* Hexagonal frame around each badge */
+.cred-hex {
+  --hex-w: 116px;
+  width: var(--hex-w);
+  height: calc(var(--hex-w) * 1.1547);
+  padding: 1.5px;
+  margin-bottom: 10px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  background: linear-gradient(160deg, rgba(56, 189, 248, 0.45), rgba(186, 215, 247, 0.12) 45%, rgba(16, 185, 129, 0.4));
+  transition: background 0.3s ease, transform 0.4s var(--ease-out);
+}
+
+.cred-hex-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  background: radial-gradient(circle at 50% 38%, rgba(56, 189, 248, 0.12), transparent 70%), var(--bg-surface-1);
+}
+
 .cred-card img {
-  width: 88px;
-  height: 88px;
+  width: 80px;
+  height: 80px;
   object-fit: contain;
-  margin-bottom: 8px;
   filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+}
+
+.cred-card:hover .cred-hex,
+.cred-card:focus-visible .cred-hex {
+  background: linear-gradient(160deg, var(--accent-cyan), rgba(186, 215, 247, 0.25) 45%, var(--accent-emerald));
+  transform: scale(1.04);
 }
 
 .cred-name {
@@ -2929,12 +2966,32 @@ a.venue-inner .venue-meta {
   .cred-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .cred-grid > .cred-card,
+  .cred-grid > .cred-card:nth-child(4) {
+    grid-column: auto;
+  }
 }
 
 @media (max-width: 380px) {
+  .cred-hex {
+    --hex-w: 100px;
+  }
+
   .cred-card img {
-    width: 72px;
-    height: 72px;
+    width: 68px;
+    height: 68px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cred-hex {
+    transition: none;
+  }
+
+  .cred-card:hover .cred-hex,
+  .cred-card:focus-visible .cred-hex {
+    transform: none;
   }
 }
 
