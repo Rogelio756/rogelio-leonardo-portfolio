@@ -3055,11 +3055,24 @@ a.venue-inner .venue-meta {
   letter-spacing: 0.05em;
 }
 
-.edu-thesis a {
+.edu-thesis a,
+.edu-desc a,
+.edu-cred-link {
   color: var(--accent-cyan);
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-color: rgba(56, 189, 248, 0.4);
+}
+
+.edu-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.edu-card .mini-card-tags {
+  margin-bottom: 0;
 }
 
 /* Lists inside project detail blocks */

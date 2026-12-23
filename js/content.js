@@ -134,6 +134,13 @@
     edu_2_inst: "Samsung Electronics & SIC Mexico",
     edu_2_meta: "Two cohorts (2024 and 2025-2026)",
     edu_2_spec: "Applied Deep Learning, Computer Vision pipelines, IoT & embedded architectures.",
+    edu_ibm_inst: "IBM SkillsBuild & SkillUp Online",
+    edu_ibm_meta: "Sep – Dec 2026",
+    edu_ibm_role_label: "Role",
+    edu_ibm_role: "Technical Lead & Team Coordinator, OMNIMORPH · Sports Track",
+    edu_ibm_desc: "Hands-on program building AI solutions for real-world challenges. I led the OMNIMORPH team and built <a href=\"#project-mini-2\">Omnimorph · MATEO</a>, which turns a football clip into a tactical explanation in Spanish that you can check in the same video.",
+    edu_ibm_tag_cv: "Computer Vision",
+    edu_ibm_creds: "3 IBM credentials earned",
 
     // Contact
     contact_sub: "Available for embedded vision engineering, edge AI research collaborations, and engineering roles. Graduating April 2027.",
@@ -226,6 +233,8 @@
     cred_ceneval_aria: "Verify: Leadership (SIC) – Intermediate, CENEVAL · 2026",
     cred_ibm_aria: "Verify: Enterprise Design Thinking Practitioner, IBM SkillsBuild · Credly · 2026",
     cred_branding_aria: "Verify: Personal Branding, UDEM · Credly · 2024",
+    cred_ibm_lab_aria: "Verify: AI Experiential Learning Lab: Industry Immersion, IBM SkillsBuild · Credly · 2026",
+    cred_ibm_agentic_aria: "Verify: Make Agentic AI Work for You, IBM SkillsBuild · Credly · 2026",
 
     // Hero quick access
     ql_heading: "QUICK ACCESS",
@@ -479,6 +488,13 @@
     edu_2_inst: "Samsung Electronics & SIC México",
     edu_2_meta: "Dos cohortes (2024 y 2025-2026)",
     edu_2_spec: "Deep Learning aplicado, pipelines de Visión Artificial, IoT y arquitecturas embebidas.",
+    edu_ibm_inst: "IBM SkillsBuild y SkillUp Online",
+    edu_ibm_meta: "sep – dic 2026",
+    edu_ibm_role_label: "Rol",
+    edu_ibm_role: "Líder técnico y coordinador del equipo OMNIMORPH · Track Deportes",
+    edu_ibm_desc: "Programa práctico para crear soluciones de IA a desafíos reales. Lideré al equipo OMNIMORPH y construí <a href=\"#project-mini-2\">Omnimorph · MATEO</a>, que convierte un clip de fútbol en una explicación táctica en español que se puede comprobar en el mismo video.",
+    edu_ibm_tag_cv: "Visión por computadora",
+    edu_ibm_creds: "3 credenciales de IBM obtenidas",
 
     // Contact
     contact_sub: "Disponible para ingeniería en visión embebida, colaboraciones de investigación en Edge AI y oportunidades laborales. Titulación en abril 2027.",
@@ -571,6 +587,8 @@
     cred_ceneval_aria: "Verificar: Liderazgo SIC – Intermedio, CENEVAL · 2026",
     cred_ibm_aria: "Verificar: Enterprise Design Thinking Practitioner, IBM SkillsBuild · Credly · 2026",
     cred_branding_aria: "Verificar: Branding Personal, UDEM · Credly · 2024",
+    cred_ibm_lab_aria: "Verificar: AI Experiential Learning Lab: Industry Immersion, IBM SkillsBuild · Credly · 2026",
+    cred_ibm_agentic_aria: "Verificar: Make Agentic AI Work for You, IBM SkillsBuild · Credly · 2026",
 
     // Hero quick access
     ql_heading: "ACCESO RÁPIDO",
